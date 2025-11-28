@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Servicios - Jair Mina</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="Imagenes/favicon.ico" sizes="16*16">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css">
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>SysPro Solutions</h1>
+        <p>Soluciones Tecnológicas Profesionales a tu Alcance</p>
+        <img src="Imagenes/Syspro.jpg" alt="logo"  width="140px" class="logo">
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobremi">Sobre mi</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#testimonios">Testimonio</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <section id="sobremi">
+        <h2>Sobre Mí</h2>
+        <div class="contenido-sobremi">
+            <img src="Imagenes/Foto.png" alt="Jair Mina" class="foto-perfil">
+            <p>Hola, soy Jair Mina, especialista en soluciones tecnológicas con experiencia en desarrollo web, soporte IT y consultoría en sistemas. Mi objetivo es ayudar a empresas y emprendedores a optimizar sus procesos a través de la tecnología, brindando servicios personalizados y eficientes.</p>
+            <p>Con un enfoque en la innovación y el diseño, ofrezco soluciones modernas que potencian la presencia digital de negocios y mejoran su eficiencia operativa.</p>
+        </div>
+    </section>
+    
+    <section id="servicios">
+        <h2>Nuestros Servicios</h2>
+        <div class="servicio">
+            <h3>Soporte Técnico</h3>
+            <p>Resolución de problemas y asistencia técnica para empresas y emprendedores.</p>
+        </div>
+        <div class="servicio">
+            <h3>Mantenimiento</h3>
+            <p>Optimización y mantenimiento preventivo y correctivo de sistemas.</p>
+        </div>
+        <div class="servicio">
+            <h3>Diseño de Paginas Web</h3>
+            <p>Creación de sitios web modernos, responsivos y optimizados para mejorar la presencia digital de tu negocio.</p>
+        </div>
+        <div class="servicio">
+            <h3>Consultoría</h3>
+            <p>Asesoramiento en tecnología para mejorar procesos y eficiencia.</p>
+        </div>
+    </section>
+    <section id="testimonios">
+        <h2>Lo que dicen nuestros clientes</h2>
+    
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="testimonio">
+                        <p>"Jair nos ayudó a mejorar nuestro sitio web y automatizar la atención en WhatsApp. ¡Servicio excelente!"</p>
+                        <h4>Juan Pérez</h4>
+                        <span>CEO de XYZ Corp.</span>
+                    </div>
+                </div>
+    
+                <div class="swiper-slide">
+                    <div class="testimonio">
+                        <p>"Excelente soporte técnico, rápido y eficaz. Recomiendo SysPro Solutions al 100%."</p>
+                        <h4>María López</h4>
+                        <span>Emprendedora</span>
+                    </div>
+                </div>
+    
+                <div class="swiper-slide">
+                    <div class="testimonio">
+                        <p>"Gracias a Jair, ahora mi empresa tiene una presencia digital profesional y automatización en ventas."</p>
+                        <h4>Carlos Mendoza</h4>
+                        <span>Fundador de Tech Solutions</span>
+                    </div>
+                </div>
+            </div>
+    
+            <!-- Botones de navegación -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+    
+            <!-- Paginación -->
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+    </section>
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <form id="form-contacto">
+            <input type="text" id="nombre" placeholder="Tu Nombre">
+            <input type="email" id="email" placeholder="Tu Email">
+            <textarea id="mensaje" placeholder="Tu Mensaje"></textarea>
+            <button type="submit" id="btn-enviar">Enviar</button>
+        </form>
+        <p id="mensaje-exito" style="display:none; color:green;">Mensaje enviado con éxito.</p>
+
+        <h2>Mensajes Recibidos</h2>
+    <center><table border="1"></center>
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Email</th>
+            <th>Mensaje</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody id="tabla-mensajes"></tbody>
+</table>
+    </section>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/573228587742" class="whatsapp-float" target="_blank">
+        <img src="Imagenes/whatsapp_logo_icon.ico" alt="WhatsApp">
+    </a>
+
+    <footer>
+        <p>&copy; 2025 Jair Mina | Todos los derechos reservados</p>
+        <div class="redes-sociales">
+            <a href="https://linkedin.com/in/hector-jair-mina-garces-b47897216" target="_blank">
+                <img src="Imagenes/linkedin-icon.ico" alt="LinkedIn">
+            </a>
+            <a href="https://www.facebook.com/share/15qpU5TrmG/" target="_blank">
+                <img src="Imagenes/Facebook_icon.ico" alt="Facebook">
+            </a>
+            <a href="https://www.instagram.com/syspro.solutions?igsh=eGVxdG1kYWdqcjhk" target="_blank">
+                <img src="Imagenes/instagram_icon.ico" alt="Instagram">
+            </a>
+        </div>
+    </footer>
+    <script src="validaciones.js"></script>
+</body>
+</html>
